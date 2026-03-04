@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "shadowblade",
+  "version": "${version}",
+  "name": "ShadowBlade",
+  "description": "Legendary weapons mod with altars, abilities, and the Void Ascension quest.",
+  "authors": ["tsg"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "tsg.shadowblade.ShadowBladeMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
